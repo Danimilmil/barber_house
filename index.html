@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Barbe House | Seu estilo merece um lugar à altura</title>
+<meta name="description" content="Barbe House: cortes de alto padrão, barba impecável e uma experiência premium. Agende seu horário.">
+<meta name="theme-color" content="#171512">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#inicio">Barbe House</a>
+  <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#servicos">Serviços</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#localizacao">Localização</a>
+    <a class="btn small" href="#agendar">Agendar horário</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="pole" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <img class="hero-photo" src="assets/photos/image-1.webp" alt="Interior sofisticado da Barbe House com cadeira de barbeiro e detalhes em madeira escura" width="1600" height="900">
+  <img class="hero-art" src="assets/hero-art.svg" alt="" width="600" height="600">
+  <div class="hero-in">
+    <p class="slogan">Seu estilo merece um lugar à altura.</p>
+    <h1>Seu visual começa aqui.</h1>
+    <p class="lead">Na <strong>Barbe House</strong>, você encontra cortes de alto padrão, barba impecável e uma experiência premium feita para destacar o seu estilo.</p>
+    <div class="actions">
+      <a class="btn" href="#agendar">Agendar horário</a>
+      <a class="btn ghost" href="#servicos">Conheça nossos serviços</a>
+    </div>
+    <p class="fine">Agende seu horário e viva o padrão Barbe House.</p>
+  </div>
+</section>
+
+<section id="sobre" class="sobre">
+  <h2>Mais do que uma barbearia</h2>
+  <div class="cols">
+    <p>A <strong>Barbe House</strong> é um espaço exclusivo criado para homens que valorizam estilo, cuidado e personalidade. Unimos técnicas modernas, atendimento personalizado e um ambiente sofisticado para oferecer uma experiência completa em cada visita.</p>
+    <p>Nossos profissionais são especializados em cortes masculinos, degradês, acabamento, barba e tratamentos que realçam o melhor de cada cliente. Do visual clássico ao mais contemporâneo, transformamos sua identidade em um corte impecável.</p>
+  </div>
+  <p class="close">Presença, atitude e excelência em cada detalhe.</p>
+</section>
+
+<section id="espaco" class="espaco">
+  <h2>O espaço</h2>
+  <div class="gallery-intro">
+    <p>Um ambiente pensado para desacelerar, cuidar do visual e sair com a presença renovada.</p>
+  </div>
+  <div class="grid">
+    <figure class="wide"><img src="assets/photos/image-2.webp" alt="Barbeiro realizando um corte degradê com precisão" loading="lazy"><figcaption>Precisão em cada movimento</figcaption></figure>
+    <figure><img src="assets/photos/image-3.webp" alt="Ritual de cuidado e acabamento da barba" loading="lazy"><figcaption>O ritual da barba</figcaption></figure>
+    <figure><img src="assets/photos/image-4.webp" alt="Ferramentas clássicas de barbearia sobre balcão de madeira" loading="lazy"><figcaption>Ferramentas de mestre</figcaption></figure>
+  </div>
+  <p class="note">A experiência Barbe House combina técnica, atmosfera e atenção aos detalhes.</p>
+</section>
+
+<section id="servicos" class="servicos">
+  <h2>Serviços</h2>
+  <ul class="lista">
+    <li><img class="ic" src="assets/icons/tesoura.svg" alt="" width="44" height="44"><div><h3>Corte masculino</h3><p>Tesoura ou máquina, do clássico ao moderno.</p></div><span>R$ 55</span></li>
+    <li><img class="ic" src="assets/icons/degrade.svg" alt="" width="44" height="44"><div><h3>Degradê</h3><p>Transição precisa e acabamento na navalha.</p></div><span>R$ 60</span></li>
+    <li><img class="ic" src="assets/icons/barba.svg" alt="" width="44" height="44"><div><h3>Barba</h3><p>Toalha quente, desenho e hidratação.</p></div><span>R$ 45</span></li>
+    <li><img class="ic" src="assets/icons/combo.svg" alt="" width="44" height="44"><div><h3>Corte + barba</h3><p>A experiência completa em uma visita.</p></div><span>R$ 90</span></li>
+    <li><img class="ic" src="assets/icons/sobrancelha.svg" alt="" width="44" height="44"><div><h3>Sobrancelha</h3><p>Alinhamento natural, sem exagero.</p></div><span>R$ 20</span></li>
+    <li><img class="ic" src="assets/icons/tratamento.svg" alt="" width="44" height="44"><div><h3>Hidratação e tratamentos</h3><p>Cuidado para cabelo, barba e couro cabeludo.</p></div><span>R$ 40</span></li>
+  </ul>
+  <p class="note">Valores de exemplo. Edite em index.html.</p>
+</section>
+
+<section id="agendar" class="agendar">
+  <h2>Agende seu horário</h2>
+  <form id="form" novalidate>
+    <label>Nome<input name="nome" required autocomplete="name"></label>
+    <label>Serviço
+      <select name="servico" required>
+        <option value="">Escolha um serviço</option>
+        <option>Corte masculino</option><option>Degradê</option><option>Barba</option>
+        <option>Corte + barba</option><option>Sobrancelha</option><option>Hidratação e tratamentos</option>
+      </select>
+    </label>
+    <div class="row">
+      <label>Dia<input type="date" name="dia" required></label>
+      <label>Horário<input type="time" name="hora" required></label>
+    </div>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<section id="localizacao" class="local">
+  <h2>Onde estamos</h2>
+  <p>Rua Exemplo, 123 - Centro<br>São Paulo - SP</p>
+  <p>Seg a sex, 9h às 20h. Sábado, 9h às 18h.</p>
+  <div class="actions">
+    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+    <a class="btn ghost" id="map" href="#" target="_blank" rel="noopener">Ver localização</a>
+  </div>
+</section>
+</main>
+
+<footer><strong>Barbe House</strong> - presença, atitude e excelência em cada detalhe.</footer>
+
+<div class="dock">
+  <a href="#agendar">Agendar horário</a>
+  <a id="wa2" href="#" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
